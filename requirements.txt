@@ -1,0 +1,13 @@
+kagglehub
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
+langchain-community
+langchain-chroma
+transformers
+gradio
+ipywidgets
+notebook
+ipykernel
